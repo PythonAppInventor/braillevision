@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Model weights (downloaded by setup script, ~50MB)
+# Leave commented if you DO want to commit weights for HF Spaces deploy.
+# weights/*.pt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Local artifacts
+runs/
+*.log
+.test_output/
+
+# media (uploaded to YouTube, not needed in repo)
+*.mov
+*.mp4
+*.MOV
+*.MP4
+
+*.mov
+*.mp4
+*.MOV
+*.MP4

@@ -1,0 +1,19 @@
+# Web framework
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+
+# Vision pipeline
+ultralytics>=8.1          # YOLOv8 inference (pulls in opencv, torch, etc.)
+pillow>=10.0
+numpy>=1.24
+
+# Optional: OpenAI smart post-correction (set OPENAI_API_KEY to enable)
+openai>=1.0
+
+# Notes:
+#   - opencv-python is pulled in transitively by ultralytics; we use it for
+#     CLAHE preprocessing. If it's missing, preprocess.py degrades gracefully.
+#   - liblouis Python binding is finicky on macOS - we use the lou_translate
+#     CLI subprocess as the primary backend, which always works after
+#     `brew install liblouis`. See pipeline/translate.py.
